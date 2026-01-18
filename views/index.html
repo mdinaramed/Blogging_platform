@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Blog CRUD</title>
+  <link rel="stylesheet" href="/style.css"/>
+</head>
+<body>
+  <main class="wrap">
+    <header class="head">
+      <h1>Blogging_platform</h1>
+      <p>Interface for CRUD API</p>
+    </header>
+
+    <section class="card">
+      <h2 id="formTitle">Create post</h2>
+
+      <form id="form" class="form">
+        <input type="hidden" id="id" />
+
+        <label>
+          Title
+          <input id="title" placeholder="My first vlog" />
+        </label>
+
+        <label>
+          Body
+          <textarea id="body" placeholder="Hello AITU life"></textarea>
+        </label>
+
+        <label>
+          Author(optional)
+          <input id="author" placeholder="Anonymous" />
+        </label>
+
+        <div class="row">
+          <button class="btn" type="submit" id="saveBtn">Save</button>
+          <button class="btn ghost" type="button" id="cancelBtn">Cancel</button>
+          <button class="btn ghost" type="button" id="refreshBtn">Refresh</button>
+        </div>
+
+        <div id="msg" class="msg"></div>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Posts</h2>
+      <div id="list" class="list"></div>
+      <div id="empty" class="empty">No posts yet</div>
+    </section>
+  </main>
+
+  <script src="/main.js"></script>
+</body>
+</html>
